@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    github.com/project-slug: smg-real-estate/Swift-UltiMock-Binary
+  name: swift-ultimock-binary
+  description: Binary distribution of Swift UltiMock.
+  links:
+  - url: https://github.com/smg-real-estate/Swift-UltiMock-Binary
+    title: GitHub Repo
+    icon: github
+spec:
+  type: library
+  lifecycle: production
+  owner: jolly-appsolotls
